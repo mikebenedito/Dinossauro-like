@@ -79,4 +79,9 @@ const loop = setInterval(() => {
 
 
 
-document.addEventListener('keydown', jump);
+document.addEventListener('keydown', (event) => {
+    if (event.code === 'Space') {
+        event.preventDefault();
+        jump();
+    }
+});
